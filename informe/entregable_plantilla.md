@@ -146,8 +146,8 @@ Este informe resume el proceso seguido, las evidencias recopiladas y las medidas
 | Riesgo | Bajo |
 | Recomendación | Mantener esta separación y no usar el correo educativo en redes sociales, foros o tiendas online. |
 
-![Consulta en Epieos](evidencias/Epieos.png)
-![Resultado de Holehe](evidencias/holehe.png)
+![Consulta en Epieos](../evidencias/Epieos.png)
+![Resultado de Holehe](../evidencias/holehe.png)
 
 ### 5.2 Datos de contacto (emails, teléfonos, estructuras)
 
@@ -188,7 +188,7 @@ Este informe resume el proceso seguido, las evidencias recopiladas y las medidas
 | Riesgo | Bajo |
 | Recomendación | Revisar `git config user.email` antes de publicar repositorios y usar la dirección privada `noreply` de GitHub cuando proceda. |
 
-![Búsqueda en GitHub](evidencias/github.png)
+![Búsqueda en GitHub](../evidencias/github.png)
 
 ### 5.5 Brechas y filtraciones (consulta pasiva)
 
@@ -203,8 +203,8 @@ Este informe resume el proceso seguido, las evidencias recopiladas y las medidas
 | Riesgo | Bajo |
 | Recomendación | Usar una contraseña única para esta cuenta y activar 2FA si el administrador de EducaAnd lo permite. |
 
-![Resultado en Have I Been Pwned](evidencias/haveibeenpwned.png)
-![Resultado en DeHashed](evidencias/dehashed.png)
+![Resultado en Have I Been Pwned](../evidencias/haveibeenpwned.png)
+![Resultado en DeHashed](../evidencias/dehashed.png)
 
 ## 6. Resumen de riesgos
 
@@ -264,8 +264,8 @@ Este informe resume el proceso seguido, las evidencias recopiladas y las medidas
 ### 9.3 Evidencias (índice)
 
 - `evidencias/`:
-  - [Consulta en Epieos](evidencias/Epieos.png) - Sin resultados para el correo auditado.
-  - [Consulta en Holehe](evidencias/holehe.png) - Sin registros detectados (opción de recuperación desactivada).
-  - [Búsqueda en GitHub](evidencias/github.png) - Sin resultados para `jreisan780` ni `jreisan780@g.educaand.es`.
-  - [Consulta en Have I Been Pwned](evidencias/haveibeenpwned.png) - 0 brechas detectadas.
-  - [Consulta en DeHashed](evidencias/dehashed.png) - Sin apariciones en filtraciones.
+  - [Consulta en Epieos](../evidencias/Epieos.png) - Sin resultados para el correo auditado.
+  - [Consulta en Holehe](../evidencias/holehe.png) - Sin registros detectados (opción de recuperación desactivada).
+  - [Búsqueda en GitHub](../evidencias/github.png) - Sin resultados para `jreisan780` ni `jreisan780@g.educaand.es`.
+  - [Consulta en Have I Been Pwned](../evidencias/haveibeenpwned.png) - 0 brechas detectadas.
+  - [Consulta en DeHashed](../evidencias/dehashed.png) - Sin apariciones en filtraciones.
