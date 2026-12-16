@@ -1,4 +1,4 @@
-[Ir al informe (plantilla a completar)](informe/IS-2.d.01-Iniciales.md)
+[Ir al informe (plantilla a completar)](informe/IS-2.d.01-EFAGML.md)
 
 # IS 2.d.02 - OSINT (Auditoría pasiva)
 
